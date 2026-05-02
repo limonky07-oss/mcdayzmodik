@@ -1,0 +1,26 @@
+{
+  "alert": {
+    "category": "player",
+    "sounds": [
+      "mcdayzholdclick:alert"
+    ]
+  },
+  "hit": {
+    "category": "player",
+    "sounds": [
+      "mcdayzholdclick:eaolwpzhgsba"
+    ]
+  },
+  "kill": {
+    "category": "player",
+    "sounds": [
+      "mcdayzholdclick:re-zero-return-by-death"
+    ]
+  },
+  "headshot": {
+    "category": "player",
+    "sounds": [
+      "mcdayzholdclick:eaolwpzhgsba"
+    ]
+  }
+}

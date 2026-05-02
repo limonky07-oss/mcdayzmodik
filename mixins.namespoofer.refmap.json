@@ -1,0 +1,85 @@
+{
+  "mappings": {
+    "ru/mcdayz/holdclick/mixin/MixinScorePlayerTeam": {
+      "formatPlayerName(Lnet/minecraft/scoreboard/Team;Ljava/lang/String;)Ljava/lang/String;": "Lnet/minecraft/scoreboard/ScorePlayerTeam;func_96667_a(Lnet/minecraft/scoreboard/Team;Ljava/lang/String;)Ljava/lang/String;"
+    },
+    "ru/mcdayz/holdclick/mixin/MixinGuiIngame": {
+      "Lnet/minecraft/scoreboard/ScorePlayerTeam;formatPlayerName(Lnet/minecraft/scoreboard/Team;Ljava/lang/String;)Ljava/lang/String;": "Lnet/minecraft/scoreboard/ScorePlayerTeam;func_96667_a(Lnet/minecraft/scoreboard/Team;Ljava/lang/String;)Ljava/lang/String;",
+      "renderScoreboard": "Lnet/minecraft/client/gui/GuiIngame;func_180475_a(Lnet/minecraft/scoreboard/ScoreObjective;Lnet/minecraft/client/gui/ScaledResolution;)V"
+    },
+    "ru/mcdayz/holdclick/mixin/MixinEntityPlayerDisplayName": {
+      "getDisplayName": "Lnet/minecraft/entity/player/EntityPlayer;func_145748_c_()Lnet/minecraft/util/text/ITextComponent;"
+    },
+    "ru/mcdayz/holdclick/mixin/MixinEntityPlayer": {
+      "getName": "Lnet/minecraft/entity/player/EntityPlayer;func_70005_c_()Ljava/lang/String;"
+    },
+    "ru/mcdayz/holdclick/mixin/MixinNetworkPlayerInfo": {
+      "getDisplayName": "Lnet/minecraft/client/network/NetworkPlayerInfo;func_178854_k()Lnet/minecraft/util/text/ITextComponent;"
+    },
+    "ru/mcdayz/holdclick/mixin/MixinScoreboard": {
+      "getPlayersTeam": "Lnet/minecraft/scoreboard/Scoreboard;func_96509_i(Ljava/lang/String;)Lnet/minecraft/scoreboard/ScorePlayerTeam;"
+    },
+    "ru/mcdayz/holdclick/mixin/MixinGuiNewChat": {
+      "printChatMessageWithOptionalDeletion": "Lnet/minecraft/client/gui/GuiNewChat;func_146234_a(Lnet/minecraft/util/text/ITextComponent;I)V"
+    },
+    "ru/mcdayz/holdclick/mixin/MixinGuiPlayerTabOverlay": {
+      "getPlayerName": "Lnet/minecraft/client/gui/GuiPlayerTabOverlay;func_175243_a(Lnet/minecraft/client/network/NetworkPlayerInfo;)Ljava/lang/String;"
+    }
+  },
+  "data": {
+    "notch": {
+      "ru/mcdayz/holdclick/mixin/MixinScorePlayerTeam": {
+        "formatPlayerName(Lnet/minecraft/scoreboard/Team;Ljava/lang/String;)Ljava/lang/String;": "Lbhh;a(Lbhm;Ljava/lang/String;)Ljava/lang/String;"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinGuiIngame": {
+        "Lnet/minecraft/scoreboard/ScorePlayerTeam;formatPlayerName(Lnet/minecraft/scoreboard/Team;Ljava/lang/String;)Ljava/lang/String;": "Lbhh;a(Lbhm;Ljava/lang/String;)Ljava/lang/String;",
+        "renderScoreboard": "Lbiq;a(Lbhg;Lbit;)V"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinEntityPlayerDisplayName": {
+        "getDisplayName": "Laed;i_()Lhh;"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinEntityPlayer": {
+        "getName": "Laed;h_()Ljava/lang/String;"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinNetworkPlayerInfo": {
+        "getDisplayName": "Lbsc;l()Lhh;"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinScoreboard": {
+        "getPlayersTeam": "Lbhk;g(Ljava/lang/String;)Lbhh;"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinGuiNewChat": {
+        "printChatMessageWithOptionalDeletion": "Lbjb;a(Lhh;I)V"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinGuiPlayerTabOverlay": {
+        "getPlayerName": "Lbjq;a(Lbsc;)Ljava/lang/String;"
+      }
+    },
+    "searge": {
+      "ru/mcdayz/holdclick/mixin/MixinScorePlayerTeam": {
+        "formatPlayerName(Lnet/minecraft/scoreboard/Team;Ljava/lang/String;)Ljava/lang/String;": "Lnet/minecraft/scoreboard/ScorePlayerTeam;func_96667_a(Lnet/minecraft/scoreboard/Team;Ljava/lang/String;)Ljava/lang/String;"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinGuiIngame": {
+        "Lnet/minecraft/scoreboard/ScorePlayerTeam;formatPlayerName(Lnet/minecraft/scoreboard/Team;Ljava/lang/String;)Ljava/lang/String;": "Lnet/minecraft/scoreboard/ScorePlayerTeam;func_96667_a(Lnet/minecraft/scoreboard/Team;Ljava/lang/String;)Ljava/lang/String;",
+        "renderScoreboard": "Lnet/minecraft/client/gui/GuiIngame;func_180475_a(Lnet/minecraft/scoreboard/ScoreObjective;Lnet/minecraft/client/gui/ScaledResolution;)V"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinEntityPlayerDisplayName": {
+        "getDisplayName": "Lnet/minecraft/entity/player/EntityPlayer;func_145748_c_()Lnet/minecraft/util/text/ITextComponent;"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinEntityPlayer": {
+        "getName": "Lnet/minecraft/entity/player/EntityPlayer;func_70005_c_()Ljava/lang/String;"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinNetworkPlayerInfo": {
+        "getDisplayName": "Lnet/minecraft/client/network/NetworkPlayerInfo;func_178854_k()Lnet/minecraft/util/text/ITextComponent;"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinScoreboard": {
+        "getPlayersTeam": "Lnet/minecraft/scoreboard/Scoreboard;func_96509_i(Ljava/lang/String;)Lnet/minecraft/scoreboard/ScorePlayerTeam;"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinGuiNewChat": {
+        "printChatMessageWithOptionalDeletion": "Lnet/minecraft/client/gui/GuiNewChat;func_146234_a(Lnet/minecraft/util/text/ITextComponent;I)V"
+      },
+      "ru/mcdayz/holdclick/mixin/MixinGuiPlayerTabOverlay": {
+        "getPlayerName": "Lnet/minecraft/client/gui/GuiPlayerTabOverlay;func_175243_a(Lnet/minecraft/client/network/NetworkPlayerInfo;)Ljava/lang/String;"
+      }
+    }
+  }
+}

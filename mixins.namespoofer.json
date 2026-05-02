@@ -1,0 +1,21 @@
+{
+  "required": false,
+  "minVersion": "0.7.11",
+  "package": "ru.mcdayz.holdclick.mixin",
+  "refmap": "mixins.namespoofer.refmap.json",
+  "target": "@env(DEFAULT)",
+  "compatibilityLevel": "JAVA_8",
+  "mixins": [
+  ],
+  "client": [
+    "MixinNetworkPlayerInfo",
+    "MixinGuiPlayerTabOverlay",
+    "MixinScoreboard",
+    "MixinEntityPlayerSP",
+    "MixinAbstractClientPlayer",
+    "MixinGuiNewChat",
+    "MixinGuiChat",
+    "MixinGuiIngame",
+    "MixinScorePlayerTeam"
+  ]
+}
